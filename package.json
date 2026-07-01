@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",
-    "@opennextjs/cloudflare": "^1.19.11",
+    "@opennextjs/cloudflare": "^1.20.1",
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.38.0",
     "appwrite": "^26.0.0",
